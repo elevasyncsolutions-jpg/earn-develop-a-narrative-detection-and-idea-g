@@ -1,0 +1,9 @@
+{
+  "name": "develop-a-narrative-detection-and-idea-generation-tool",
+  "version": "1.0.0",
+  "description": "Develop a narrative detection and idea generation tool",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  }
+}
